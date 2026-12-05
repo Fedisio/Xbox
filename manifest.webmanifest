@@ -1,0 +1,10 @@
+{
+  "name": "Xbox JARVIS Control Station",
+  "short_name": "JARVIS Xbox",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050b16",
+  "theme_color": "#050b16",
+  "orientation": "landscape",
+  "icons": []
+}
